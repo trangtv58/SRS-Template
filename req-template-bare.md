@@ -4,7 +4,7 @@
 ### 1.1 Mục tiêu tài liệu
 Mô tả các yêu cầu chức năng và phi chức năng cho hệ thống [Tên dự án].
 Mô tả các yêu cầu chức năng và phi chức năng cho hệ thống [Tên dự án].
-
+Mô tả các yêu cầu chức năng và phi chức năng cho hệ thống [Tên dự án].
 ### 1.2 Phạm vi dự án
 - Hệ thống cho phép ...
 - Không bao gồm ...
